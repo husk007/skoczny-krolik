@@ -19,6 +19,18 @@ Cała gra to jeden plik `index.html` – bez bibliotek, bez instalacji, bez serw
 | M | Dźwięk wł./wył. |
 | Spacja / Enter | Start i ponowna gra |
 
+### Telefon i tablet
+
+Gra działa na ekranach dotykowych. Najwygodniej gra się w poziomie: przy pierwszym stuknięciu gra przechodzi na pełny ekran i próbuje obrócić go poziomo (Android).
+
+| Gest / przycisk | Akcja |
+|---|---|
+| Stuknięcie w ekran lub przycisk ⬆ | Skok (dwa stuknięcia = podwójny skok, przytrzymanie = wyższy skok) |
+| Przytrzymanie ⬇ | Kucnięcie |
+| ⏸ / 🔊 | Pauza / dźwięk |
+
+Gdy przełączysz się do innej aplikacji, gra sama się zatrzymuje.
+
 ## Zasady
 
 - Start z 3 życiami (maks. 5). Po trafieniu królik przez chwilę miga i jest nietykalny.
